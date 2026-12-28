@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+# Local database
+backend/data/
+*.sqlite3
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+# Personal and environment files
+.env
+.env.*
+.DS_Store

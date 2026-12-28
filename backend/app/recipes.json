@@ -1,0 +1,957 @@
+[
+  {
+    "id": 1,
+    "name": "Egg fried rice",
+    "category": "Rice & grains",
+    "minutes": 15,
+    "ingredients": [
+      "eggs",
+      "rice",
+      "garlic",
+      "soy sauce",
+      "oil",
+      "green onions"
+    ],
+    "steps": [
+      "Scramble the eggs in a hot oiled pan.",
+      "Add minced garlic and cooked, cooled rice; stir-fry until hot.",
+      "Stir in soy sauce and sliced green onions."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 2,
+    "name": "Tomato garlic pasta",
+    "category": "Pasta",
+    "minutes": 20,
+    "ingredients": [
+      "pasta",
+      "tomatoes",
+      "garlic",
+      "olive oil",
+      "salt",
+      "basil"
+    ],
+    "steps": [
+      "Boil pasta in salted water until tender.",
+      "Sauté garlic and chopped tomatoes in olive oil until saucy.",
+      "Toss with pasta and fresh basil."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 3,
+    "name": "Grilled cheese",
+    "category": "Sandwiches",
+    "minutes": 10,
+    "ingredients": [
+      "bread",
+      "cheese",
+      "butter"
+    ],
+    "steps": [
+      "Butter the outside of two slices of bread.",
+      "Sandwich cheese between them and cook over medium-low heat.",
+      "Flip and cook until both sides are golden and cheese melts."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 4,
+    "name": "Avocado toast",
+    "category": "Breakfast",
+    "minutes": 10,
+    "ingredients": [
+      "bread",
+      "avocado",
+      "lemon",
+      "salt",
+      "black pepper"
+    ],
+    "steps": [
+      "Toast the bread in a dry skillet (or toaster if available).",
+      "Mash avocado with lemon juice, salt and pepper.",
+      "Spread on toast."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 5,
+    "name": "Cheese omelette",
+    "category": "Breakfast",
+    "minutes": 12,
+    "ingredients": [
+      "eggs",
+      "cheese",
+      "butter",
+      "salt",
+      "black pepper"
+    ],
+    "steps": [
+      "Beat eggs with salt and pepper.",
+      "Melt butter in a skillet and pour in eggs.",
+      "Add cheese, fold and cook until eggs are set."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 6,
+    "name": "Chicken fried rice",
+    "category": "Rice & grains",
+    "minutes": 25,
+    "ingredients": [
+      "chicken",
+      "rice",
+      "eggs",
+      "garlic",
+      "soy sauce",
+      "oil",
+      "green onions"
+    ],
+    "steps": [
+      "Cut chicken into small pieces and cook in oil to 165°F (74°C).",
+      "Scramble eggs, then stir in garlic and cooked rice.",
+      "Return chicken and season with soy sauce and green onions."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 7,
+    "name": "Banana pancakes",
+    "category": "Breakfast",
+    "minutes": 15,
+    "ingredients": [
+      "banana",
+      "eggs",
+      "flour",
+      "milk",
+      "baking powder",
+      "butter"
+    ],
+    "steps": [
+      "Mash banana and whisk in eggs and milk.",
+      "Stir in flour and baking powder.",
+      "Cook small pancakes in butter, flipping when bubbles appear."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 8,
+    "name": "Caprese salad",
+    "category": "Salads",
+    "minutes": 10,
+    "ingredients": [
+      "tomatoes",
+      "mozzarella",
+      "basil",
+      "olive oil",
+      "salt",
+      "black pepper"
+    ],
+    "steps": [
+      "Slice tomatoes and mozzarella.",
+      "Layer with basil leaves.",
+      "Drizzle with olive oil and season."
+    ],
+    "equipment": "No cook"
+  },
+  {
+    "id": 9,
+    "name": "Tuna melt",
+    "category": "Sandwiches",
+    "minutes": 15,
+    "ingredients": [
+      "canned tuna",
+      "bread",
+      "cheese",
+      "mayonnaise",
+      "black pepper"
+    ],
+    "steps": [
+      "Mix drained canned tuna with mayonnaise and pepper.",
+      "Spread over bread and top with cheese.",
+      "Toast in a covered skillet over medium-low heat until hot and melted."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 10,
+    "name": "Chickpea salad",
+    "category": "Salads",
+    "minutes": 15,
+    "ingredients": [
+      "chickpeas",
+      "cucumber",
+      "tomatoes",
+      "lemon",
+      "olive oil",
+      "salt"
+    ],
+    "steps": [
+      "Drain and rinse canned chickpeas.",
+      "Dice cucumber and tomatoes and mix with chickpeas.",
+      "Dress with olive oil, lemon juice and salt."
+    ],
+    "equipment": "No cook"
+  },
+  {
+    "id": 11,
+    "name": "Garlic butter noodles",
+    "category": "Pasta",
+    "minutes": 15,
+    "ingredients": [
+      "pasta",
+      "garlic",
+      "butter",
+      "parmesan",
+      "salt"
+    ],
+    "steps": [
+      "Cook pasta in salted water.",
+      "Sauté minced garlic in butter over low heat.",
+      "Toss noodles with garlic butter and parmesan."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 12,
+    "name": "Black bean tacos",
+    "category": "Quick meals",
+    "minutes": 20,
+    "ingredients": [
+      "black beans",
+      "tortillas",
+      "onion",
+      "cheese",
+      "lime",
+      "oil"
+    ],
+    "steps": [
+      "Sauté chopped onion in oil and add drained black beans.",
+      "Warm tortillas and spoon in beans.",
+      "Top with cheese and lime juice."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 13,
+    "name": "Tomato soup",
+    "category": "Soups",
+    "minutes": 30,
+    "ingredients": [
+      "tomatoes",
+      "onion",
+      "garlic",
+      "olive oil",
+      "vegetable broth",
+      "salt"
+    ],
+    "steps": [
+      "Sauté chopped onion and garlic in oil.",
+      "Add tomatoes and broth; simmer until tomatoes soften.",
+      "Blend carefully until smooth and season with salt."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 14,
+    "name": "Roasted potatoes",
+    "category": "Quick meals",
+    "minutes": 35,
+    "ingredients": [
+      "potatoes",
+      "olive oil",
+      "salt",
+      "black pepper",
+      "garlic"
+    ],
+    "steps": [
+      "Heat oven to 425°F (220°C).",
+      "Cut potatoes into bite-size pieces and toss with oil, minced garlic, salt and pepper.",
+      "Roast until tender and golden, turning halfway."
+    ],
+    "equipment": "Oven"
+  },
+  {
+    "id": 15,
+    "name": "Yogurt berry parfait",
+    "category": "Breakfast",
+    "minutes": 5,
+    "ingredients": [
+      "yogurt",
+      "berries",
+      "granola",
+      "honey"
+    ],
+    "steps": [
+      "Spoon yogurt into a glass.",
+      "Layer berries and granola.",
+      "Finish with honey."
+    ],
+    "equipment": "No cook"
+  },
+  {
+    "id": 16,
+    "name": "Cucumber sandwich",
+    "category": "Sandwiches",
+    "minutes": 10,
+    "ingredients": [
+      "bread",
+      "cucumber",
+      "cream cheese",
+      "salt",
+      "black pepper"
+    ],
+    "steps": [
+      "Spread cream cheese on bread.",
+      "Slice cucumber thinly and layer on bread.",
+      "Season, close the sandwich and cut."
+    ],
+    "equipment": "No cook"
+  },
+  {
+    "id": 17,
+    "name": "Spinach quesadilla",
+    "category": "Quick meals",
+    "minutes": 15,
+    "ingredients": [
+      "tortillas",
+      "spinach",
+      "cheese",
+      "oil"
+    ],
+    "steps": [
+      "Wilt spinach in a lightly oiled pan.",
+      "Fill a tortilla with spinach and cheese, then fold.",
+      "Toast on both sides until crisp and melted."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 18,
+    "name": "Lentil soup",
+    "category": "Soups",
+    "minutes": 40,
+    "ingredients": [
+      "lentils",
+      "carrots",
+      "onion",
+      "garlic",
+      "vegetable broth",
+      "olive oil",
+      "salt"
+    ],
+    "steps": [
+      "Sauté chopped onion, carrots and garlic in oil.",
+      "Add rinsed lentils and broth; simmer until lentils are tender.",
+      "Season with salt and serve."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 19,
+    "name": "Peanut butter banana toast",
+    "category": "Breakfast",
+    "minutes": 5,
+    "ingredients": [
+      "bread",
+      "peanut butter",
+      "banana"
+    ],
+    "steps": [
+      "Toast the bread in a dry skillet (or toaster if available).",
+      "Spread with peanut butter.",
+      "Top with banana slices."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 20,
+    "name": "Chicken cucumber wraps",
+    "category": "Sandwiches",
+    "minutes": 20,
+    "ingredients": [
+      "chicken",
+      "tortillas",
+      "cucumber",
+      "yogurt",
+      "lemon",
+      "salt"
+    ],
+    "steps": [
+      "Slice chicken and cook thoroughly to 165°F (74°C).",
+      "Stir yogurt with lemon juice and salt.",
+      "Fill warm tortillas with cooked chicken, cucumber and sauce."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 21,
+    "name": "Mushroom risotto",
+    "category": "Rice & grains",
+    "minutes": 40,
+    "ingredients": [
+      "rice",
+      "mushrooms",
+      "onion",
+      "vegetable broth",
+      "butter",
+      "parmesan"
+    ],
+    "steps": [
+      "Sauté mushrooms and onion in butter.",
+      "Stir in short-grain rice and add warm broth gradually while stirring until rice is tender.",
+      "Finish with parmesan."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 22,
+    "name": "Lemon garlic quinoa",
+    "category": "Rice & grains",
+    "minutes": 25,
+    "ingredients": [
+      "quinoa",
+      "garlic",
+      "lemon",
+      "olive oil",
+      "salt"
+    ],
+    "steps": [
+      "Rinse quinoa and cook in water according to package directions.",
+      "Sauté garlic in olive oil.",
+      "Toss quinoa with garlic, lemon juice and salt."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 23,
+    "name": "Greek-inspired salad",
+    "category": "Salads",
+    "minutes": 10,
+    "ingredients": [
+      "cucumber",
+      "tomatoes",
+      "feta",
+      "olive oil",
+      "lemon",
+      "black pepper"
+    ],
+    "steps": [
+      "Dice cucumber and tomatoes.",
+      "Add crumbled feta.",
+      "Toss with olive oil, lemon and pepper."
+    ],
+    "equipment": "No cook"
+  },
+  {
+    "id": 24,
+    "name": "Easy shakshuka",
+    "category": "Quick meals",
+    "minutes": 25,
+    "ingredients": [
+      "eggs",
+      "tomatoes",
+      "onion",
+      "garlic",
+      "olive oil",
+      "paprika",
+      "salt"
+    ],
+    "steps": [
+      "Sauté onion and garlic in olive oil, then add tomatoes, paprika and salt.",
+      "Simmer until slightly thickened.",
+      "Make wells, crack in eggs, cover and cook until whites and yolks are set."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 25,
+    "name": "Creamy mushroom pasta",
+    "category": "Pasta",
+    "minutes": 25,
+    "ingredients": [
+      "pasta",
+      "mushrooms",
+      "garlic",
+      "cream",
+      "butter",
+      "parmesan"
+    ],
+    "steps": [
+      "Cook pasta and reserve a little cooking water.",
+      "Sauté sliced mushrooms and garlic in butter.",
+      "Add cream and parmesan, then toss with pasta and loosen with cooking water if needed."
+    ],
+    "equipment": "Stovetop"
+  },
+  {
+    "id": 26,
+    "name": "Microwave mac & cheese",
+    "category": "Pasta",
+    "minutes": 12,
+    "equipment": "Microwave",
+    "ingredients": [
+      "macaroni",
+      "milk",
+      "cheddar",
+      "salt",
+      "black pepper"
+    ],
+    "steps": [
+      "Put macaroni and water in a large microwave-safe bowl. Microwave in short intervals, stirring, until tender; drain excess water.",
+      "Stir in milk and shredded cheddar. Heat in 30-second intervals, stirring until melted.",
+      "Season with salt and pepper."
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Upgraded instant ramen",
+    "category": "Quick meals",
+    "minutes": 10,
+    "equipment": "Microwave",
+    "ingredients": [
+      "instant ramen",
+      "frozen peas",
+      "green onions",
+      "sesame oil",
+      "sriracha"
+    ],
+    "steps": [
+      "Prepare noodles in a large microwave-safe bowl according to package instructions.",
+      "Add peas and microwave until hot.",
+      "Stir in seasoning, green onions, sesame oil and sriracha."
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Kimchi rice bowl",
+    "category": "Rice & grains",
+    "minutes": 8,
+    "equipment": "Microwave",
+    "ingredients": [
+      "microwave rice",
+      "kimchi",
+      "canned tuna",
+      "sesame oil",
+      "seaweed"
+    ],
+    "steps": [
+      "Heat the rice following package directions.",
+      "Top with drained tuna and kimchi.",
+      "Finish with sesame oil and crumbled seaweed."
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Microwave mug cake",
+    "category": "Snacks & sweets",
+    "minutes": 5,
+    "equipment": "Microwave",
+    "ingredients": [
+      "flour",
+      "cocoa powder",
+      "sugar",
+      "milk",
+      "oil",
+      "baking powder"
+    ],
+    "steps": [
+      "Mix about 3 tablespoons flour, 1 tablespoon cocoa, 1 tablespoon sugar and a pinch of baking powder in a large microwave-safe mug.",
+      "Mix in about 3 tablespoons milk and 1 tablespoon oil.",
+      "Microwave in short intervals until cooked through and no wet batter remains. Let cool before eating."
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Overnight oats",
+    "category": "Breakfast",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "rolled oats",
+      "milk",
+      "yogurt",
+      "honey",
+      "berries"
+    ],
+    "steps": [
+      "Combine oats, milk, yogurt and honey in a covered jar.",
+      "Refrigerate overnight.",
+      "Top with berries and serve cold."
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Microwave cinnamon oatmeal",
+    "category": "Breakfast",
+    "minutes": 5,
+    "equipment": "Microwave",
+    "ingredients": [
+      "rolled oats",
+      "milk",
+      "banana",
+      "cinnamon",
+      "peanut butter"
+    ],
+    "steps": [
+      "Combine oats and milk in a large microwave-safe bowl. Microwave according to the oat package, stirring carefully.",
+      "Slice banana on top.",
+      "Finish with cinnamon and peanut butter."
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Hummus veggie wrap",
+    "category": "Sandwiches",
+    "minutes": 8,
+    "equipment": "No cook",
+    "ingredients": [
+      "tortillas",
+      "hummus",
+      "cucumber",
+      "bell pepper",
+      "spinach"
+    ],
+    "steps": [
+      "Spread hummus over a tortilla.",
+      "Add sliced cucumber, bell pepper and spinach.",
+      "Roll tightly, slice and serve."
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Deli turkey & cheese wrap",
+    "category": "Sandwiches",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "tortillas",
+      "deli turkey",
+      "cheese",
+      "lettuce",
+      "mustard"
+    ],
+    "steps": [
+      "Spread mustard over a tortilla.",
+      "Layer deli turkey, cheese and washed lettuce.",
+      "Roll into a wrap."
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Microwave bean & cheese burrito",
+    "category": "Quick meals",
+    "minutes": 8,
+    "equipment": "Microwave",
+    "ingredients": [
+      "tortillas",
+      "black beans",
+      "cheddar",
+      "salsa",
+      "microwave rice"
+    ],
+    "steps": [
+      "Heat microwave rice following package instructions.",
+      "Fill a tortilla with drained black beans, rice, cheddar and salsa.",
+      "Fold and microwave until the filling is steaming hot."
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Peanut butter apple bites",
+    "category": "Snacks & sweets",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "apple",
+      "peanut butter",
+      "granola",
+      "cinnamon"
+    ],
+    "steps": [
+      "Wash and slice an apple.",
+      "Spread peanut butter on the slices.",
+      "Sprinkle with granola and cinnamon."
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Tuna cucumber crackers",
+    "category": "Snacks & sweets",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "canned tuna",
+      "crackers",
+      "cucumber",
+      "mayonnaise",
+      "black pepper"
+    ],
+    "steps": [
+      "Mix drained tuna with mayonnaise and pepper.",
+      "Slice cucumber.",
+      "Top crackers with cucumber and tuna."
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Microwave loaded potato",
+    "category": "Quick meals",
+    "minutes": 12,
+    "equipment": "Microwave",
+    "ingredients": [
+      "potatoes",
+      "cheddar",
+      "plain greek yogurt",
+      "green onions",
+      "salt"
+    ],
+    "steps": [
+      "Wash and pierce a potato several times. Microwave on a microwave-safe plate, turning carefully halfway, until soft.",
+      "Split the potato and add cheddar and salt.",
+      "Top with yogurt and green onions."
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Chocolate banana yogurt bowl",
+    "category": "Breakfast",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "plain greek yogurt",
+      "banana",
+      "chocolate chips",
+      "granola"
+    ],
+    "steps": [
+      "Spoon yogurt into a bowl.",
+      "Add sliced banana and granola.",
+      "Sprinkle with chocolate chips."
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Salsa corn rice bowl",
+    "category": "Rice & grains",
+    "minutes": 10,
+    "equipment": "Microwave",
+    "ingredients": [
+      "microwave rice",
+      "canned corn",
+      "black beans",
+      "salsa",
+      "lime"
+    ],
+    "steps": [
+      "Heat microwave rice according to the package.",
+      "Drain corn and beans and heat until steaming.",
+      "Mix together with salsa and lime juice."
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Miso soup with tofu",
+    "category": "Soups",
+    "minutes": 10,
+    "equipment": "Microwave",
+    "ingredients": [
+      "miso paste",
+      "tofu",
+      "green onions",
+      "seaweed"
+    ],
+    "steps": [
+      "Heat water in a microwave-safe bowl until hot.",
+      "Stir in miso paste and cubed tofu.",
+      "Add seaweed and green onions; heat through as needed."
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Frozen dumpling bowl",
+    "category": "Quick meals",
+    "minutes": 15,
+    "equipment": "Stovetop",
+    "ingredients": [
+      "frozen dumplings",
+      "soy sauce",
+      "rice vinegar",
+      "sesame oil",
+      "green onions"
+    ],
+    "steps": [
+      "Cook dumplings thoroughly according to package directions.",
+      "Mix soy sauce, rice vinegar and sesame oil.",
+      "Serve dumplings with sauce and green onions."
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Pesto mozzarella sandwich",
+    "category": "Sandwiches",
+    "minutes": 8,
+    "equipment": "No cook",
+    "ingredients": [
+      "bread",
+      "pesto",
+      "mozzarella",
+      "tomatoes"
+    ],
+    "steps": [
+      "Spread pesto on bread.",
+      "Layer sliced mozzarella and tomatoes.",
+      "Close the sandwich and slice."
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Egg & spinach mug scramble",
+    "category": "Breakfast",
+    "minutes": 6,
+    "equipment": "Microwave",
+    "ingredients": [
+      "eggs",
+      "spinach",
+      "cheddar",
+      "milk",
+      "salt"
+    ],
+    "steps": [
+      "Beat eggs, a splash of milk and salt in a large microwave-safe mug.",
+      "Stir in chopped spinach and cheddar.",
+      "Microwave in 20–30 second intervals, stirring, until eggs are fully set; let stand briefly."
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Vietnamese-inspired rice paper rolls",
+    "category": "Quick meals",
+    "minutes": 15,
+    "equipment": "No cook",
+    "ingredients": [
+      "rice paper",
+      "cucumber",
+      "carrots",
+      "lettuce",
+      "cooked shrimp",
+      "peanut butter",
+      "soy sauce"
+    ],
+    "steps": [
+      "Dip rice paper briefly in water according to package directions.",
+      "Add thinly sliced vegetables and chilled cooked shrimp. Roll snugly.",
+      "Mix peanut butter, soy sauce and a little water for dipping."
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Creamy chickpea toast",
+    "category": "Sandwiches",
+    "minutes": 10,
+    "equipment": "Stovetop",
+    "ingredients": [
+      "chickpeas",
+      "bread",
+      "mayonnaise",
+      "lemon",
+      "black pepper"
+    ],
+    "steps": [
+      "Mash drained chickpeas with mayonnaise, lemon and pepper.",
+      "Toast bread in a dry skillet.",
+      "Spread the chickpea mixture over toast."
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Spinach & tomato instant noodles",
+    "category": "Quick meals",
+    "minutes": 12,
+    "equipment": "Microwave",
+    "ingredients": [
+      "instant ramen",
+      "spinach",
+      "tomatoes",
+      "garlic powder"
+    ],
+    "steps": [
+      "Cook noodles in a large microwave-safe bowl following package directions.",
+      "Add chopped tomato, spinach and garlic powder.",
+      "Microwave until the vegetables are hot and stir in seasoning."
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Simple sausage & rice skillet",
+    "category": "Rice & grains",
+    "minutes": 15,
+    "equipment": "Stovetop",
+    "ingredients": [
+      "cooked sausage",
+      "microwave rice",
+      "frozen mixed vegetables",
+      "oil",
+      "soy sauce"
+    ],
+    "steps": [
+      "Slice cooked sausage and sauté with oil.",
+      "Add frozen vegetables and cook thoroughly according to package directions.",
+      "Stir in prepared microwave rice and soy sauce, heating until steaming."
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Strawberry yogurt cup",
+    "category": "Breakfast",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "frozen strawberries",
+      "yogurt",
+      "granola",
+      "honey"
+    ],
+    "steps": [
+      "Thaw frozen strawberries in the refrigerator first.",
+      "Spoon yogurt into a cup and top with strawberries.",
+      "Add granola and honey."
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Microwave pizza toast",
+    "category": "Snacks & sweets",
+    "minutes": 7,
+    "equipment": "Microwave",
+    "ingredients": [
+      "bread",
+      "marinara sauce",
+      "mozzarella",
+      "italian seasoning"
+    ],
+    "steps": [
+      "Spread marinara sauce on bread and top with mozzarella.",
+      "Microwave on a microwave-safe plate in short intervals until cheese melts.",
+      "Sprinkle with Italian seasoning. It will be soft rather than crisp."
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Chocolate chip trail mix",
+    "category": "Snacks & sweets",
+    "minutes": 5,
+    "equipment": "No cook",
+    "ingredients": [
+      "almonds",
+      "pretzels",
+      "chocolate chips",
+      "raisins"
+    ],
+    "steps": [
+      "Mix almonds, pretzels, chocolate chips and raisins in a bowl.",
+      "Portion into containers for a quick snack."
+    ]
+  }
+]
