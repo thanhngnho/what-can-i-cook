@@ -20,6 +20,9 @@ As a college student, I wanted to make something useful for those days when I ha
 - Database: SQLite
 - Testing: Pytest
 
+## Website
+https://what-can-i-cook-29rx.onrender.com/
+
 ## Running Locally
 
 Clone the repository, open the project folder, and run `bash start.sh`.
